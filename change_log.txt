@@ -1,0 +1,3 @@
+[Fri Dec  4 21:03:20 KST 2026] Created private.sh
+[Fri Dec  4 21:03:20 KST 2026] Set owner permission to read and execute only (500)
+[Fri Dec  4 21:03:20 KST 2026] Removed all group and other permissions
